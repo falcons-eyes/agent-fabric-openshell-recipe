@@ -43,7 +43,7 @@
 - **Nemotron**: 로컬에서 계획·도구 호출·요약. 프롬프트가 기계 밖으로 안 나간다.
 - **OpenShell**: 샌드박스, 송신 정책, 여권(토큰) 주입
 - **NemoClaw**: OpenClaw 에이전트 샌드박스. preset 하나와 스킬로 같은 게이트웨이에 붙였다([`agent-node/nemoclaw/`](agent-node/nemoclaw/README.md)).
-- **NVIDIA 스킬 `nemotron-policy-generator`**: 핀테크 가드레일 정책을 이걸로 만들었다([`agent-node/guardrail/`](agent-node/guardrail/)). 가드레일 프롬프트는 영어로 둔다. Nemotron 콘텐츠 안전 모델이 영어 프롬프트로 학습됐기 때문이다.
+- **NVIDIA 스킬 `nemotron-policy-generator`**: 핀테크 가드레일 정책을 만들고 스키마를 검증했다([`agent-node/guardrail/`](agent-node/guardrail/)). 공격 메모와 정상 메모를 공식 `nvidia/nemotron-3.5-content-safety` 모델로 실행해 각각 `unsafe`, `safe`를 확인했다. 프롬프트는 모델이 학습된 영어로 두었다.
 
 ## 돌려 보기
 
