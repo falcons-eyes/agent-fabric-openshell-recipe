@@ -3,3 +3,13 @@ __pycache__/
 *.pyc
 .DS_Store
 submission/
+
+# local-only: env files, keys, agent notes, machine-specific check output
+.env
+.env.*
+*.pem
+*.key
+*.log
+.claude/settings.local.json
+CLAUDE.local.md
+.ssh/
