@@ -1,5 +1,7 @@
 # Secure Agent Passport
 
+> **Native Falcon Eyes 기술** · Agent Fabric은 [Falcon Eyes](https://falconoon.com/)의 기술이다. 문서: [docs.falconoon.com](https://docs.falconoon.com)
+
 **모델이 속아도 사고가 나지 않는 에이전트.** 에이전트가 다른 서버의 사내 데이터에 손댈 때, 무엇을 몇 분 동안 할 수 있는지 여권처럼 정해 주고, 실제로 무엇이 나갔는지 남긴다.
 
 > **TL;DR**
